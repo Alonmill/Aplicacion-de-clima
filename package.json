@@ -1,0 +1,17 @@
+{
+  "name": "05-clima-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "aplicacion de consola para el clima",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Alonso Aedo",
+  "license": "ISC",
+  "dependencies": {
+    "@colors/colors": "^1.6.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "inquirer": "^13.0.2"
+  }
+}
